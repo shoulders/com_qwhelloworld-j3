@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension type="component" method="upgrade">
-	<name>COM_QWHELLOWORLD_NAME</name><!-- Translating this is optional -->
+	<name>COM_QWHELLOWORLD</name><!-- Translating this is optional -->
 	<element>com_qwhelloworld</element>
 	<creationDate>2020-10-17</creationDate>
 	<author>QuantumWarp</author>
@@ -9,7 +9,7 @@
 	<copyright>Copyright (C) 2020 QuantumWarp. All rights reserved.</copyright>
 	<license>GNU General Public License version 3 or later; see LICENSE</license>
 	<version>1.0.0</version>
-	<description>COM_QWHELLOWORLD_DESCRIPTION</description><!-- Translating this is optional -->
+	<description>COM_QWHELLOWORLD_XML_DESCRIPTION</description><!-- Translating this is optional -->
 	<namespace>Quantumwarp\Component\Qwhelloworld</namespace><!-- Joomla 4.0 only -->	
 	<changelogurl>https://quantumwarp.com/updates/joomla/com_qwhelloworld/changelog.xml</changelogurl><!-- Joomla 4.0 only -->
 	<dlid prefix="dlid=" suffix="&amp;dummy=my.zip"/><!-- Joomla 4.0 only -->
@@ -45,10 +45,10 @@
 	<administration>
 		
 		<!-- Menu -->
-		<menu link='index.php?option=com_qwhelloworld' img="../media/com_qwhelloworld/images/tux-16x16.png">COM_QWHELLOWORLD_MENU</menu>
+		<menu link='index.php?option=com_qwhelloworld' img="../media/com_qwhelloworld/images/tux-16x16.png">COM_QWHELLOWORLD</menu>
 		<submenu>
-			<menu link="option=com_qwhelloworld">COM_QWHELLOWORLD_SUBMENU_PROJECTS</menu>
-			<menu link="option=com_categories&amp;view=categories&amp;extension=com_qwhelloworld">COM_QWHELLOWORLD_SUBMENU_CATEGORIES</menu>
+			<menu link="option=com_qwhelloworld">COM_QWHELLOWORLD_MENU_PROJECTS</menu>
+			<menu link="option=com_categories&amp;view=categories&amp;extension=com_qwhelloworld">COM_QWHELLOWORLD_MENU_CATEGORIES</menu>
 		</submenu>
 
 		<!-- Files -->
@@ -94,7 +94,7 @@
 	
 	<!-- Update Server -->		
 	<updateservers>
-		<server type="extension" priority="1" name="QWHelloWorld (Component)">https://quantumwarp.com/updates/joomla/qwhelloworld/update.xml</server>
+		<server type="extension" priority="1" name="QWHelloWorld (Component)">https://quantumwarp.com/updates/joomla/qwhelloworld-j3/update.xml</server>
 	</updateservers>		
 
 </extension>

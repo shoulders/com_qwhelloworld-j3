@@ -64,7 +64,7 @@ class Com_QwhelloworldInstallerScript
     }
 
     /**
-     * Runs just before any installation action is preformed on the component.
+     * Runs just before any installation action is performed on the component.
      * Verifications and pre-requisites should run in this function.
      *
      * @param  string    $type   - Type of PreFlight action. Possible values are:
@@ -77,7 +77,7 @@ class Com_QwhelloworldInstallerScript
      */
     public function preflight($type, $parent) 
     {
-        echo '<p>' . Text::_('COM_QWHELLOWORLD_PREFLIGHT_' . $type . '_TEXT') . '</p>';
+        echo '<p>' . Text::_('COM_QWHELLOWORLD_PREFLIGHT_' . strtoupper($type) . '_TEXT') . '</p>';
     }
 
     /**
@@ -93,6 +93,6 @@ class Com_QwhelloworldInstallerScript
      */
     function postflight($type, $parent) 
     {
-		echo '<p>' . JText::_('COM_QWHELLOWORLD_POSTFLIGHT_' . $type . '_TEXT') . '</p>';
+		echo '<p>' . JText::_('COM_QWHELLOWORLD_POSTFLIGHT_' . strtoupper($type) . '_TEXT') . '</p>';
     }
 }
